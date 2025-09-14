@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Courses | Speaking Practice AI</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="bg-primary text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1><img src="a.avif" alt="Logo" class="img-fluid rounded-circle" id="logo" height="100" width="100"></i>English Courses</h1>
+                    <p class="mb-0">Find the perfect course to improve your English skills</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <a href="index.html" class="btn btn-light">
+                        <i class="fas fa-arrow-left me-2"></i>Back to Practice
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row mb-4">
+            <div class="col-12">
+                <div class="card shadow-sm">
+                    <div class="card-body text-center py-5">
+                        <h2 class="display-5 fw-bold mb-3">Find Your Perfect English Course</h2>
+                        <p class="lead mb-4">Browse our selection of specialized courses designed to help you master English</p>
+                        <div class="d-flex justify-content-center gap-3">
+                            <button class="btn btn-primary btn-lg filter-btn" data-filter="all">All Courses</button>
+                            <button class="btn btn-outline-primary btn-lg filter-btn" data-filter="beginner">Beginner</button>
+                            <button class="btn btn-outline-primary btn-lg filter-btn" data-filter="intermediate">Intermediate</button>
+                            <button class="btn btn-outline-primary btn-lg filter-btn" data-filter="advanced">Advanced</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-4" id="coursesContainer">
+            <!-- Course 1 -->
+            <div class="col-lg-4 col-md-6 course-card" data-level="beginner">
+                <div class="card h-100 shadow-sm">
+                    <div class="position-relative">
+                        <img src="foun.jpg" class="card-img-top" alt="Beginner English" height="100" width="100">
+                        <div class="badge bg-primary position-absolute top-0 start-0 m-3">Beginner</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h4 class="card-title mb-0">English Foundations</h4>
+                            <div class="rating text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="text-muted ms-1">4.5</span>
+                            </div>
+                        </div>
+                        <p class="card-text">Build your basic English skills with grammar, vocabulary, and simple conversations.</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>40+ video lessons</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Interactive exercises</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Pronunciation guide</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Progress tracking</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-clock text-muted me-2"></i>
+                                <span>8 weeks</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <a href="https://youtu.be/xTLK0iHLxFs?si=ssC31mCVG59f8YQM" target="_blank" class="btn btn-primary w-100 enroll-btn">
+                            Enroll Now
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+
+            <!-- Course 2 -->
+            <div class="col-lg-4 col-md-6 course-card" data-level="intermediate">
+                <div class="card h-100 shadow-sm">
+                    <div class="position-relative">
+                        <img src="cm.webp" class="card-img-top" alt="Intermediate English" height="10" width="10">
+                        <div class="badge bg-warning text-dark position-absolute top-0 start-0 m-3">Intermediate</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h4 class="card-title mb-0">Conversation Mastery</h4>
+                            <div class="rating text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="text-muted ms-1">5.0</span>
+                            </div>
+                        </div>
+                        <p class="card-text">Develop fluency and confidence in everyday conversations and discussions.</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>60+ video lessons</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Real-life dialogues</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Idioms & expressions</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Speaking exercises</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-clock text-muted me-2"></i>
+                                <span>10 weeks</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <div class="card-footer bg-white border-0">
+                            <a href="https://youtu.be/HaXrILAmiEU?si=kcIJBjlQzuF6jXAd" target="_blank" class="btn btn-primary w-100 enroll-btn">
+                                Enroll Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Course 3 -->
+            <div class="col-lg-4 col-md-6 course-card" data-level="advanced">
+                <div class="card h-100 shadow-sm">
+                    <div class="position-relative">
+                        <img src="be.png" class="card-img-top" alt="Advanced English" height="100" width="100">
+                        <div class="badge bg-danger position-absolute top-0 start-0 m-3">Advanced</div>
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <h4 class="card-title mb-0">Business English Pro</h4>
+                            <div class="rating text-warning">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="text-muted ms-1">4.8</span>
+                            </div>
+                        </div>
+                        <p class="card-text">Master professional communication for meetings, presentations, and emails.</p>
+                        <ul class="list-unstyled mb-4">
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>50+ video lessons</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Case studies</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Cultural tips</li>
+                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Writing templates</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <i class="fas fa-clock text-muted me-2"></i>
+                                <span>12 weeks</span>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="card-footer bg-white border-0">
+                        <a href="https://youtu.be/LWh45qJtuFc?si=VQdBGVLBdW1U_BzE" target="_blank" class="btn btn-primary w-100 enroll-btn">
+                            Enroll Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional courses can be added here -->
+        </div>
+    </main>
+    <!-- Add this modal dialog at the bottom of the body, before the scripts -->
+<div class="modal fade" id="voiceAssistantModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header bg-primary text-white">
+          <h5 class="modal-title"><i class="fas fa-robot me-2"></i>AI Voice Assistant</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="conversation-container bg-light p-3 rounded mb-3" style="height: 300px; overflow-y: auto;" id="conversationContainer">
+            <div class="assistant-message mb-2">
+              <div class="d-flex">
+                <div class="flex-shrink-0">
+                  <div class="avatar bg-primary text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 32px; height: 32px;">
+                    <i class="fas fa-robot"></i>
+                  </div>
+                </div>
+                <div class="flex-grow-1 ms-3">
+                  <div class="message-content bg-white p-3 rounded">
+                    <p class="mb-0">Hello! I'm your English practice assistant. Let's have a conversation. How are you today?</p>
+                  </div>
+                  <small class="text-muted">AI Assistant - Just now</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="input-group mb-3">
+            <input type="text" class="form-control" id="userInput" placeholder="Type your response...">
+            <button class="btn btn-outline-secondary" type="button" id="voiceInputBtn">
+              <i class="fas fa-microphone"></i>
+            </button>
+            <button class="btn btn-primary" type="button" id="sendMessageBtn">Send</button>
+          </div>
+          
+          <div class="correction-container bg-warning bg-opacity-10 p-3 rounded" id="correctionContainer" style="display: none;">
+            <h6><i class="fas fa-exclamation-circle text-warning me-2"></i>Correction Suggestion</h6>
+            <p class="mb-1"><strong>You said:</strong> <span id="originalSentence" class="text-danger"></span></p>
+            <p class="mb-0"><strong>Better:</strong> <span id="correctedSentence" class="text-success"></span></p>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <div class="form-check form-switch">
+            <input class="form-check-input" type="checkbox" id="autoCorrectToggle" checked>
+            <label class="form-check-label" for="autoCorrectToggle">Auto-correction</label>
+          </div>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Add this button to your header or main navigation -->
+  <button class="btn btn-success position-fixed" style="bottom: 20px; right: 20px; z-index: 1000; border-radius: 50%; width: 60px; height: 60px;" id="voiceAssistantBtn">
+    <i class="fas fa-robot fa-lg"></i>
+  </button>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5>English Speaking Practice AI</h5>
+                    <p class="mb-0">Helping you master English one course at a time.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="index.html" class="btn btn-outline-light me-2">
+                        <i class="fas fa-home me-2"></i>Home
+                    </a>
+                    <a href="#" class="btn btn-outline-light">
+                        <i class="fas fa-question-circle me-2"></i>Help
+                    </a>
+                </div>
+            </div>
+            <hr class="my-3 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 English Speaking Practice AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="courses.js"></script>
+</body>
+</html>

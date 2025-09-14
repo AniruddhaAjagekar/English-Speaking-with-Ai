@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Speaking Practice AI</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="bg-primary text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1><img src="a.avif" alt="Logo" class="img-fluid rounded-circle" id="logo" height="100" width="100"></i>English Speaking Practice AI</h1>
+                    <p class="mb-0">Improve your English with our AI-powered practice tool</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <img src="logo.jpg" alt="Logo" class="img-fluid rounded-circle" id="logo" height="150" width="150">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row">
+            <div class="col-lg-8">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-info text-white">
+                        <h3 class="mb-0"><i class="fas fa-comment-dots me-2"></i>Practice Area</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label for="promptSelect" class="form-label">Select a practice prompt:</label>
+                            <select class="form-select" id="promptSelect">
+                                <option value="">-- Choose a topic --</option>
+                                <option value="introduce">Introduce yourself</option>
+                                <option value="hobbies">Talk about your hobbies</option>
+                                <option value="vacation">Describe your last vacation</option>
+                                <option value="future">Describe your future plans</option>
+                                <option value="custom">Custom topic</option>
+                            </select>
+                        </div>
+                        <div class="mb-3" id="customPromptContainer" style="display: none;">
+                            <label for="customPrompt" class="form-label">Enter your custom prompt:</label>
+                            <input type="text" class="form-control" id="customPrompt">
+                        </div>
+                        <div class="mb-3">
+                            <label for="userResponse" class="form-label">Your response:</label>
+                            <textarea class="form-control" id="userResponse" rows="5" placeholder="Type or speak your response here..."></textarea>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <button class="btn btn-success" id="startRecording">
+                                <i class="fas fa-microphone me-2"></i>Start Recording
+                            </button>
+                            <button class="btn btn-primary" id="analyzeText">
+                                <i class="fas fa-spell-check me-2"></i>Analyze Text
+                            </button>
+                            <button class="btn btn-danger" id="clearText">
+                                <i class="fas fa-trash-alt me-2"></i>Clear
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-header bg-warning text-dark">
+                        <h3 class="mb-0"><i class="fas fa-chart-bar me-2"></i>Analysis Results</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="row text-center mb-3">
+                            <div class="col-md-4">
+                                <div class="card bg-light p-3">
+                                    <h5>Correct Sentences</h5>
+                                    <h2 class="text-success" id="correctCount">0</h2>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card bg-light p-3">
+                                    <h5>Grammar Errors</h5>
+                                    <h2 class="text-danger" id="errorCount">0</h2>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="card bg-light p-3">
+                                    <h5>Accuracy</h5>
+                                    <h2 class="text-primary" id="accuracy">0%</h2>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <h5>Suggested Corrections:</h5>
+                            <div class="p-3 bg-light rounded" id="corrections">
+                                <p class="text-muted mb-0">Your corrections will appear here after analysis.</p>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <h5>Feedback:</h5>
+                            <div class="p-3 bg-light rounded" id="feedback">
+                                <p class="text-muted mb-0">Your detailed feedback will appear here after analysis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-success text-white">
+                        <h3 class="mb-0"><i class="fas fa-lightbulb me-2"></i>Tips for Better English</h3>
+                    </div>
+                    <div class="card-body">
+                        <a href="listen.html" class="text-decoration-none text-dark">
+                            <div class="d-flex mb-3">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-volume-up text-success fs-4"></i>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5 class="mb-1">Listen More</h5>
+                                    <p class="mb-0">Regular listening improves pronunciation and comprehension.</p>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <div class="d-flex mb-3">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-book text-success fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h5>Read Aloud</h5>
+                                <p class="mb-0">Reading aloud helps with fluency and confidence.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-3">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-users text-success fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h5>Practice Daily</h5>
+                                <p class="mb-0">Consistent practice is key to language mastery.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex">
+                            <div class="flex-shrink-0">
+                                <i class="fas fa-smile text-success fs-4"></i>
+                            </div>
+                            <div class="flex-grow-1 ms-3">
+                                <h5>Don't Fear Mistakes</h5>
+                                <p class="mb-0">Errors are part of learning - embrace them!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-secondary text-white">
+                        <h3 class="mb-0"><i class="fas fa-history me-2"></i>Practice History</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="list-group" id="historyList">
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">Self Introduction</h6>
+                                    <small>3 days ago</small>
+                                </div>
+                                <p class="mb-1">Accuracy: 78%</p>
+                                <small class="text-muted">5 sentences, 3 errors</small>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">My Hobbies</h6>
+                                    <small>1 week ago</small>
+                                </div>
+                                <p class="mb-1">Accuracy: 65%</p>
+                                <small class="text-muted">7 sentences, 5 errors</small>
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">Future Plans</h6>
+                                    <small>2 weeks ago</small>
+                                </div>
+                                <p class="mb-1">Accuracy: 82%</p>
+                                <small class="text-muted">4 sentences, 1 error</small>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <img src="english.png" alt="Learning English" class="img-fluid rounded mb-3" height="100" width="100">
+                        <h4>Need more help?</h4>
+                        <p>Check out our premium courses for personalized learning!</p>
+                        <!-- In the right column card where the button appears -->
+<a href="courses.html" class="btn btn-outline-primary">Explore Courses</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>English Speaking Practice AI</h5>
+                    <p class="mb-0">Helping you master English one sentence at a time.</p>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">Home</a></li>
+                        <li><a href="#" class="text-white">About</a></li>
+                        <li><a href="#" class="text-white">Courses</a></li>
+                        <li><a href="#" class="text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Connect With Us</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2023 English Speaking Practice AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
